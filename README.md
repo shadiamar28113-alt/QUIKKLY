@@ -1,1 +1,1 @@
-# QUIKKLY
+# QUICKLY
